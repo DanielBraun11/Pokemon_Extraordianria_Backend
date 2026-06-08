@@ -1,0 +1,2 @@
+MONGO_URL=mongodb+srv://danielbraunsandino_db_user:BVSWokzTbkGXIlfV@cluster11.ocdeybu.mongodb.net/?appName=Cluster11
+SUPER_SECRETO=una_clave_secreta_muy_larga_y_segura
